@@ -1,0 +1,42 @@
+{
+  "name": "se2",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "lint": "eslint src",
+    "clean": "rimraf build",
+    "prebuild": "npm run clean && npm run lint",
+    "build": "tsc",
+    "postbuild": "echo \"Finished build successfully\"",
+    "prestart": "npm run build",
+    "start": "node build/index.js",
+    "dev": "tsx watch src/index.ts",
+    "test": "jest --runInBand"
+  },
+  "keywords": [],
+  "author": "Hadi Fadel",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/jest": "^30.0.0",
+    "@types/node": "^26.6.12",
+    "eslint": "^10.17.0",
+    "globals": "^17.15.0",
+    "jest": "^30.5.2",
+    "rimraf": "^6.1.5",
+    "ts-jest": "^29.4.15",
+    "ts-node": "10.9.2",
+    "tsx": "^4.23.16",
+    "typescript": "5.9.3",
+    "typescript-eslint": "^8.76.0"
+  },
+  "dependencies": {
+    "csv-parse": "^7.0.3",
+    "csv-stringify": "^6.9.0",
+    "dotenv": "^18.0.10",
+    "fast-xml-parser": "^5.12.1",
+    "winston": "^3.19.0"
+  }
+}
